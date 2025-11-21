@@ -1,0 +1,84 @@
+
+<style>
+     
+      body{
+          background-color=:lightgray;
+      }
+      
+      .home{ 
+           background: #003680;
+           padding: 15px;
+           text-align: center;
+            
+      }
+      .home a{
+              color: white;
+            margin: 0 15px;
+            text-decoration:none;
+            font-size: 18px;
+      }
+      .home a:hover {
+                     text-decoration: underline;
+      }
+      .nine{
+           color:white;
+           background-color:#004aad;
+           padding:40px ;
+           text-align:center;
+           font-weight:bold;
+           font-size:40px;
+           height:40px;
+      }
+     
+      header{color:white;
+      background-color:#00AD05;
+      padding:40px ;
+      text-align:center;
+      font-size: 40px;
+      font-weight: bold;
+      height: 40px;
+       }
+       
+       .section{
+                padding:40px;
+                background:white;
+                margin: 20px;
+                border-radius:10px;
+                box-shadow:0 0 10px rgba(0,0,0,0.15);
+       }
+      .hero{
+            text-shadow: 2px 2px 8px black;
+            text-align: center;
+            font-size:30;
+      }
+       .last{
+             text-align: center;
+             padding: 15px;
+             margin-top: 40px;
+             background:#00AD05; 
+             color: white;
+             font-weight: bold;
+       }
+       
+       nav{
+           background: #3E9405;
+           padding: 15px;
+           text-align: center;
+       }
+       nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration:none;
+            font-size: 18px;
+        }
+       nav a:hover {
+            text-decoration: underline;
+            
+        }
+        
+       
+</style>
+
+
+
+
